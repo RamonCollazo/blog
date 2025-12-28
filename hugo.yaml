@@ -1,0 +1,19 @@
+baseURL: https://raymondcollazo.com/
+languageCode: en-us
+title: Raymond Collazo
+theme: ["PaperMod"]
+
+params:
+  env: production
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 20
+    

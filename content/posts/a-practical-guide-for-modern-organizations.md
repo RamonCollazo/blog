@@ -170,7 +170,7 @@ A workable AI security approach looks like “secure SDLC,” but tailored:
     *	What data does it touch? (public, internal, sensitive, regulated)
     *	What is the blast radius if it fails or is abused?
     For high-impact use cases, require additional controls: human review, audits, and formal approval.
-2.	**Data protection and privacy-by-design**\
+2.	**Data protection and privacy-by-design**
     *	Minimize sensitive data in prompts and logs
     *	Apply redaction for identifiers (names, MRNs, SSNs, tokens)
     *	Use strict retention rules for prompts and outputs

@@ -190,7 +190,7 @@ A workable AI security approach looks like “secure SDLC,” but tailored:
     *	Jailbreak-like behavior
     *	Toxic output and unsafe recommendations
     *	Tool misuse scenarios
-    Capture these tests as regression suites—AI updates can reintroduce old weaknesses.
+    Capture these tests as regression suites, AI updates can reintroduce old weaknesses.
 5.	**Monitoring and incident response for AI**\
     AI systems need telemetry:
     *	Prompt logs (carefully sanitized)

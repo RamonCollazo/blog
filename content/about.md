@@ -5,7 +5,8 @@ layout: 'single'
 url: '/about'
 ---
 
-Hi, I’m Ramon Collazo 👋
+Hi, I’m **Ramon Collazo** 👋\
+(You can also call me **Raymond**)
 
 I’m an aspiring DevOps Engineer currently pursuing a Master’s degree in Computer Science, with a technical background in Electronics Engineering and also in Electrical Engineering. This blog is my personal learning space, a place where I document what I’m studying, building, breaking, and improving along the way.
 

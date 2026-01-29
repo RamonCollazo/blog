@@ -2,6 +2,9 @@
 date: '2025-12-28T01:23:47-04:00'
 draft: false
 title: 'A Practical Guide for Modern Organizations'
+cover:
+    image: "practical-guide.png"
+    relative: true
 ---
 
 Because we are in a time where data is the lifeblood of the modern enterprise, the ability to withstand and recover from disruption is no longer just an option, it is a fundamental principle of information integrity. More often, organizations fail because they where unprepared for the medium-sized incidents: a cloud outage during payroll week, a ransomware event that freezes scheduling, a vendor breach that leaks credentials, or an AI tool that quietly exposes sensitive data. The good news is that resilience is a skill that can be built systematically, through contingency planning, business continuity planning, and a clear approach to cybersecurity including AI. This blog explores the vital intersection of these three pillars and how they form the backbone of organizational resilience.

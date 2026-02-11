@@ -8,6 +8,8 @@ cover:
 ---
 Customers’ experiences with services are the real measure of how reliable it is. Yet in many IT organizations, development and operations teams have conflicting priorities. One side is rewarded for shipping features quickly, while the other is responsible for keeping systems stable. Site Reliability Engineering (SRE) is the practice of balancing the velocity of feature delivery with the risk to reliability. It is broadly applicable. SRE can benefit IT teams whether they operate in the cloud, on-premises, or hybrid environments, and whether they are working on large initiatives or improving day-to-day operations.
 
+---
+
 ## DevOps and SRE
 
 DevOps emerged to close the gaps between development and operations. Historically, these groups often worked in separate silos with different day-to-day responsibilities, different incentives, and different definitions of success. DevOps aimed to reduce friction by improving collaboration, shared responsibility, and automation so that teams could deliver changes faster without sacrificing stability.
@@ -26,6 +28,8 @@ Many SRE practices map cleanly to common DevOps principles:
 - Measure reliability and toil: track what matters and use data to guide prioritization and investment.
 
 With that foundation, SRE moves the discussion from opinions to measurable outcomes.
+
+---
 
 ## SRE reliability concepts and culture
 
@@ -58,6 +62,8 @@ This is one of the most important outcomes of SLOs and error budgets. They creat
 Organizations developing an SRE culture should also focus on alignment. This includes creating a unified vision of what reliability means for the business, determining what collaboration looks like in practice, and sharing knowledge among teams through documentation, runbooks, and repeatable incident processes. 
 
 With these concepts in place, SRE becomes actionable.
+
+---
 
 ## CI/CD, design thinking, toil, and the human side of change
 
@@ -94,6 +100,8 @@ SRE improvements often require changes in how teams work. That can trigger resis
 This is why change should be presented as an opportunity tied to outcomes, not as a critique of past work. Clear communication helps. Leaders should explain what is changing, why it is changing, what success looks like, and how teams will be supported. People react to change in many ways, so adoption improves when leaders tailor communication, provide training and documentation, and create space for feedback during the transition.
 
 CI/CD practices, thoughtful design, and toil reduction are the execution layer that makes SRE practical.
+
+---
 
 ## Measuring reliability and regulating workload
 
@@ -151,6 +159,8 @@ To make truly data-driven decisions, teams also need to reduce the impact of unc
 Bias shows up in what teams choose to measure, which incidents they treat as important, whose input gets amplified, and which explanations feel “obvious” during root cause analysis. SRE culture counters this by using clear definitions, consistent measurement, and transparent review. When metrics, incident processes, and priorities are visible, decisions become easier to challenge constructively and improve over time.
 
 With reliability and toil measured clearly, teams can regulate workload more effectively and invest in the work that improves reliability sustainably.
+
+---
 
 ## Applying SRE in an organization
 

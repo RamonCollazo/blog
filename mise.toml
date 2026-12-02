@@ -3,7 +3,7 @@ hugo = "0.171.0"
 
 [tasks.serve]
 description = "Hugo dev server with drafts (http://localhost:1313)"
-run = "hugo server -D"
+run = "hugo server -D --port 1313"
 
 [tasks.build]
 description = "Production build into ./public"

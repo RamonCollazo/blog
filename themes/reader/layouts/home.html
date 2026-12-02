@@ -1,0 +1,16 @@
+{{ define "bodyclass" }}is-home{{ end }}
+{{ define "main" }}
+<section class="hero">
+  <div class="wrap intro">
+    <h1>{{ site.Params.description }}</h1>
+    {{ with site.Params.intro }}<p>{{ . | markdownify }}</p>{{ end }}
+  </div>
+</section>
+<div class="wrap">
+  {{ $posts := where site.RegularPages "Section" "posts" }}
+  <section aria-labelledby="posts-h">
+    <h2 class="list-head" id="posts-h">Posts</h2>
+    {{ partial "entries.html" $posts }}
+  </section>
+</div>
+{{ end }}

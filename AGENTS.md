@@ -15,7 +15,7 @@ Cloudflare from `master` using `build.sh`.
 | `content/posts/<slug>/` | One page bundle per post: `index.md` plus its images (cover image set with `cover.image` and `cover.relative`) |
 | `content/about.md` | The About page |
 | `layouts/` | Site overrides on top of the theme |
-| `themes/` | The theme (PaperMod as a submodule today) |
+| `themes/reader/` | The theme, kept in this repo (no submodule). `params.palette` in `hugo.yaml` picks the palette: `slate` (default), `warm`, `cool`, `ivory` or `oatmeal` |
 | `build.sh` | The Cloudflare build: installs pinned tools, then `hugo --gc --minify` |
 
 ## Rules

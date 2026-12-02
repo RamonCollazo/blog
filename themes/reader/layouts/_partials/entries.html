@@ -1,0 +1,12 @@
+<ol class="entries" reversed>
+  {{- range . }}
+  <li class="entry">
+    {{ partial "thumb.html" . }}
+    <div class="entry-text">
+      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      {{ with .Summary | plainify | htmlUnescape | truncate 190 }}<p>{{ . }}</p>{{ end }}
+      <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time><span>{{ .ReadingTime }} min read</span>{{ if .Draft }}<span class="draft">Draft</span>{{ end }}</p>
+    </div>
+  </li>
+  {{- end }}
+</ol>

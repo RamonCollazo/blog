@@ -1,0 +1,3 @@
+{{- $num := "" -}}
+{{- if eq .Level 2 -}}{{- with findRE `^\d{1,2}\.\s` .PlainText 1 -}}{{- $num = index (findRE `^\d+` (index . 0) 1) 0 -}}{{- end -}}{{- end -}}
+<h{{ .Level }} id="{{ .Anchor }}"{{ if $num }} class="numbered"{{ end }}>{{ if $num }}<span class="h-num">{{ $num }}<span class="h-dot">.</span></span> <span class="h-text">{{ replaceRE `^\d{1,2}\.\s+` "" .Text | safeHTML }} <a class="anchor" href="#{{ .Anchor }}" aria-label="Link to section: {{ .PlainText }}">#</a></span>{{ else }}{{ .Text }} <a class="anchor" href="#{{ .Anchor }}" aria-label="Link to section: {{ .PlainText }}">#</a>{{ end }}</h{{ .Level }}>

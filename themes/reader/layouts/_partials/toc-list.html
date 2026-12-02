@@ -1,0 +1,5 @@
+<ol>
+  {{- range . }}
+  <li><a href="#{{ .ID }}">{{ .Title | safeHTML }}</a></li>
+  {{- end }}
+</ol>

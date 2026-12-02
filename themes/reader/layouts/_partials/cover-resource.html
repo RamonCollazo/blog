@@ -1,0 +1,3 @@
+{{- $r := false -}}
+{{- with .Params.cover -}}{{- with .image -}}{{- with $.Resources.Get . -}}{{- $r = . -}}{{- end -}}{{- end -}}{{- end -}}
+{{- return $r -}}

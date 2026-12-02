@@ -1,0 +1,7 @@
+{{- with partial "cover-resource.html" . -}}
+{{- if ne .MediaType.SubType "svg" -}}
+{{- $s := .Fill "480x270 webp q80" -}}
+{{- $l := .Fill "960x540 webp q80" -}}
+<img class="entry-thumb" src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 480w, {{ $l.RelPermalink }} 960w" sizes="(min-width: 44rem) 13rem, 6.5rem" width="480" height="270" alt="" loading="lazy" decoding="async">
+{{- end -}}
+{{- end -}}

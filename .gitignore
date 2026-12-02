@@ -11,3 +11,7 @@ hugo.linux
 
 # Temporary lock file while building
 /.hugo_build.lock
+
+# Design review output (screenshots, contrast tables)
+/.impeccable/review/
+/.impeccable/mocks/

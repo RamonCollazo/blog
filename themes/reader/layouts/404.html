@@ -1,0 +1,14 @@
+{{ define "bodyclass" }}is-404{{ end }}
+{{ define "main" }}
+<header class="hero">
+  <div class="col page-head">
+    <h1>Page not found</h1>
+  </div>
+</header>
+<div class="col list-body">
+  <div class="prose">
+    <p>There is nothing at this address. The link may be out of date, or the page may have moved.</p>
+    <p>You can <a href="{{ "posts/" | relURL }}">browse all posts</a> or go back to the <a href="{{ site.Home.RelPermalink }}">home page</a>.</p>
+  </div>
+</div>
+{{ end }}

@@ -1,0 +1,12 @@
+{{- $h2 := slice -}}
+{{- range .Fragments.Headings -}}
+  {{- if eq .Level 2 -}}{{- $h2 = $h2 | append . -}}
+  {{- else if lt .Level 2 -}}
+    {{- range .Headings -}}
+      {{- if eq .Level 2 -}}{{- $h2 = $h2 | append . -}}
+      {{- else if lt .Level 2 -}}{{- range .Headings -}}{{- if eq .Level 2 -}}{{- $h2 = $h2 | append . -}}{{- end -}}{{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $h2 -}}

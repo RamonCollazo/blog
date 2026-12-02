@@ -1,0 +1,7 @@
+<footer class="site-footer">
+<div class="site-footer-in">
+  <span>&copy; {{ now.Year }} {{ site.Title }}</span>
+  {{ with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS feed</a>{{ end }}
+  <a href="#main">Back to top</a>
+</div>
+</footer>

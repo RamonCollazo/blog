@@ -1,0 +1,15 @@
+<header class="top">
+<div class="masthead">
+  <a class="masthead-title" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
+  <nav class="masthead-nav" aria-label="Main">
+    {{- $here := .RelPermalink -}}
+    {{- range site.Menus.main }}
+    <a href="{{ .URL | relURL }}"{{ if strings.HasPrefix $here (strings.TrimSuffix "/" .URL) }} aria-current="{{ if eq (strings.TrimSuffix "/" $here) (strings.TrimSuffix "/" .URL) }}page{{ else }}true{{ end }}"{{ end }}>{{ .Name }}</a>
+    {{- end }}
+    <button class="theme-toggle" type="button" hidden aria-label="Switch between light and dark" title="Switch between light and dark">
+      <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg>
+    </button>
+  </nav>
+</div>
+</header>

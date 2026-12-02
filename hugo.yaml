@@ -1,10 +1,16 @@
 baseURL: https://raymondcollazo.com/
 languageCode: en-us
 title: Raymond Collazo
-theme: ["PaperMod"]
+theme: ["reader"]
 
 params:
-  env: production
+  palette: slate
+  description: Notes on DevOps, Cloud, Security and Data, written as I learn.
+  intro: This blog is my personal learning space, a place where I document what I'm studying, building, breaking, and improving along the way. [More about me](/about/).
+
+markup:
+  highlight:
+    noClasses: false
 
 menu:
   main:
@@ -16,4 +22,3 @@ menu:
       name: About
       url: /about/
       weight: 20
-    

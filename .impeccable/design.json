@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T15:07:31.933156+00:00",
+  "title": "Design System: Raymond Collazo (reader theme)",
+  "extensions": {
+    "colorMeta": {
+      "warm-accent": {
+        "role": "primary",
+        "displayName": "Terracotta",
+        "canonical": "oklch(46% 0.14 37)",
+        "tonalRamp": [
+          "oklch(15% 0.084 37)",
+          "oklch(27% 0.14 37)",
+          "oklch(38% 0.14 37)",
+          "oklch(50% 0.14 37)",
+          "oklch(62% 0.126 37)",
+          "oklch(74% 0.098 37)",
+          "oklch(86% 0.063 37)",
+          "oklch(95% 0.028 37)"
+        ]
+      },
+      "warm-heading": {
+        "role": "secondary",
+        "displayName": "Fired Clay Ink",
+        "canonical": "oklch(33% 0.095 38)",
+        "tonalRamp": [
+          "oklch(15% 0.057 38)",
+          "oklch(27% 0.095 38)",
+          "oklch(38% 0.095 38)",
+          "oklch(50% 0.095 38)",
+          "oklch(62% 0.086 38)",
+          "oklch(74% 0.066 38)",
+          "oklch(86% 0.043 38)",
+          "oklch(95% 0.019 38)"
+        ]
+      },
+      "warm-ground": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "oklch(97.2% 0.014 82)",
+        "tonalRamp": [
+          "oklch(15% 0.008 82)",
+          "oklch(27% 0.014 82)",
+          "oklch(38% 0.014 82)",
+          "oklch(50% 0.014 82)",
+          "oklch(62% 0.013 82)",
+          "oklch(74% 0.01 82)",
+          "oklch(86% 0.006 82)",
+          "oklch(95% 0.003 82)"
+        ]
+      },
+      "warm-ink": {
+        "role": "neutral",
+        "displayName": "Brown Ink",
+        "canonical": "oklch(29% 0.022 55)",
+        "tonalRamp": [
+          "oklch(15% 0.013 55)",
+          "oklch(27% 0.022 55)",
+          "oklch(38% 0.022 55)",
+          "oklch(50% 0.022 55)",
+          "oklch(62% 0.02 55)",
+          "oklch(74% 0.015 55)",
+          "oklch(86% 0.01 55)",
+          "oklch(95% 0.004 55)"
+        ]
+      },
+      "cool-accent": {
+        "role": "primary",
+        "displayName": "Dusk Blue",
+        "canonical": "oklch(44% 0.105 232)",
+        "tonalRamp": [
+          "oklch(15% 0.063 232)",
+          "oklch(27% 0.105 232)",
+          "oklch(38% 0.105 232)",
+          "oklch(50% 0.105 232)",
+          "oklch(62% 0.095 232)",
+          "oklch(74% 0.073 232)",
+          "oklch(86% 0.047 232)",
+          "oklch(95% 0.021 232)"
+        ]
+      },
+      "cool-heading": {
+        "role": "secondary",
+        "displayName": "Deep Dusk Ink",
+        "canonical": "oklch(31% 0.08 236)",
+        "tonalRamp": [
+          "oklch(15% 0.048 236)",
+          "oklch(27% 0.08 236)",
+          "oklch(38% 0.08 236)",
+          "oklch(50% 0.08 236)",
+          "oklch(62% 0.072 236)",
+          "oklch(74% 0.056 236)",
+          "oklch(86% 0.036 236)",
+          "oklch(95% 0.016 236)"
+        ]
+      },
+      "cool-ground": {
+        "role": "neutral",
+        "displayName": "Pale Sage",
+        "canonical": "oklch(97% 0.012 148)",
+        "tonalRamp": [
+          "oklch(15% 0.007 148)",
+          "oklch(27% 0.012 148)",
+          "oklch(38% 0.012 148)",
+          "oklch(50% 0.012 148)",
+          "oklch(62% 0.011 148)",
+          "oklch(74% 0.008 148)",
+          "oklch(86% 0.005 148)",
+          "oklch(95% 0.002 148)"
+        ]
+      },
+      "cool-ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "oklch(29% 0.024 235)",
+        "tonalRamp": [
+          "oklch(15% 0.014 235)",
+          "oklch(27% 0.024 235)",
+          "oklch(38% 0.024 235)",
+          "oklch(50% 0.024 235)",
+          "oklch(62% 0.022 235)",
+          "oklch(74% 0.017 235)",
+          "oklch(86% 0.011 235)",
+          "oklch(95% 0.005 235)"
+        ]
+      },
+      "warm-support": {
+        "role": "secondary",
+        "displayName": "Moss Green",
+        "canonical": "oklch(42% 0.085 130)",
+        "tonalRamp": [
+          "oklch(15% 0.051 130)",
+          "oklch(27% 0.085 130)",
+          "oklch(38% 0.085 130)",
+          "oklch(50% 0.085 130)",
+          "oklch(62% 0.077 130)",
+          "oklch(74% 0.059 130)",
+          "oklch(86% 0.038 130)",
+          "oklch(95% 0.017 130)"
+        ]
+      },
+      "cool-support": {
+        "role": "secondary",
+        "displayName": "Amber",
+        "canonical": "oklch(43% 0.075 72)",
+        "tonalRamp": [
+          "oklch(15% 0.045 72)",
+          "oklch(27% 0.075 72)",
+          "oklch(38% 0.075 72)",
+          "oklch(50% 0.075 72)",
+          "oklch(62% 0.068 72)",
+          "oklch(74% 0.052 72)",
+          "oklch(86% 0.034 72)",
+          "oklch(95% 0.015 72)"
+        ]
+      },
+      "warm-field": {
+        "role": "neutral",
+        "displayName": "Apricot Field",
+        "canonical": "oklch(91% 0.052 60)",
+        "tonalRamp": [
+          "oklch(15% 0.031 60)",
+          "oklch(27% 0.052 60)",
+          "oklch(38% 0.052 60)",
+          "oklch(50% 0.052 60)",
+          "oklch(62% 0.047 60)",
+          "oklch(74% 0.036 60)",
+          "oklch(86% 0.023 60)",
+          "oklch(95% 0.01 60)"
+        ]
+      },
+      "cool-field": {
+        "role": "neutral",
+        "displayName": "Dusk Field",
+        "canonical": "oklch(90.5% 0.038 212)",
+        "tonalRamp": [
+          "oklch(15% 0.023 212)",
+          "oklch(27% 0.038 212)",
+          "oklch(38% 0.038 212)",
+          "oklch(50% 0.038 212)",
+          "oklch(62% 0.034 212)",
+          "oklch(74% 0.027 212)",
+          "oklch(86% 0.017 212)",
+          "oklch(95% 0.008 212)"
+        ]
+      },
+      "warm-deep": {
+        "role": "neutral",
+        "displayName": "Cocoa Footer",
+        "canonical": "oklch(31% 0.07 38)",
+        "tonalRamp": [
+          "oklch(15% 0.042 38)",
+          "oklch(27% 0.07 38)",
+          "oklch(38% 0.07 38)",
+          "oklch(50% 0.07 38)",
+          "oklch(62% 0.063 38)",
+          "oklch(74% 0.049 38)",
+          "oklch(86% 0.032 38)",
+          "oklch(95% 0.014 38)"
+        ]
+      },
+      "cool-deep": {
+        "role": "neutral",
+        "displayName": "Deep Dusk Footer",
+        "canonical": "oklch(30% 0.065 236)",
+        "tonalRamp": [
+          "oklch(15% 0.039 236)",
+          "oklch(27% 0.065 236)",
+          "oklch(38% 0.065 236)",
+          "oklch(50% 0.065 236)",
+          "oklch(62% 0.059 236)",
+          "oklch(74% 0.045 236)",
+          "oklch(86% 0.029 236)",
+          "oklch(95% 0.013 236)"
+        ]
+      },
+      "warm-card": {
+        "role": "neutral",
+        "displayName": "Card",
+        "canonical": "oklch(99.3% 0.006 85)",
+        "tonalRamp": [
+          "oklch(15% 0.004 85)",
+          "oklch(27% 0.006 85)",
+          "oklch(38% 0.006 85)",
+          "oklch(50% 0.006 85)",
+          "oklch(62% 0.005 85)",
+          "oklch(74% 0.004 85)",
+          "oklch(86% 0.003 85)",
+          "oklch(95% 0.001 85)"
+        ]
+      },
+      "cool-card": {
+        "role": "neutral",
+        "displayName": "Card",
+        "canonical": "oklch(99.3% 0.005 150)",
+        "tonalRamp": [
+          "oklch(15% 0.003 150)",
+          "oklch(27% 0.005 150)",
+          "oklch(38% 0.005 150)",
+          "oklch(50% 0.005 150)",
+          "oklch(62% 0.005 150)",
+          "oklch(74% 0.003 150)",
+          "oklch(86% 0.002 150)",
+          "oklch(95% 0.001 150)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page and post titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose at a 41rem measure."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Menu, meta, contents, table cells, buttons."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Code only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card",
+        "value": "0 10px 26px -18px var(--shadow)",
+        "purpose": "Resting post card."
+      },
+      {
+        "name": "card-hover",
+        "value": "0 22px 38px -20px var(--shadow)",
+        "purpose": "Hovered post card, lifted 3px."
+      },
+      {
+        "name": "cover",
+        "value": "0 0 0 1px rule, 0 24px 44px -24px var(--shadow)",
+        "purpose": "Cover image resting across the header field edge."
+      },
+      {
+        "name": "contents-button",
+        "value": "0 8px 20px -8px var(--shadow), 0 2px 6px -2px var(--shadow)",
+        "purpose": "The floating Contents button."
+      },
+      {
+        "name": "contents-list",
+        "value": "0 18px 40px -14px var(--shadow), 0 3px 10px -3px var(--shadow)",
+        "purpose": "The open contents list above the button."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The Contents button sliding away on scroll down and back on scroll up, 0.35s."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow-phone",
+        "value": "22.5rem"
+      },
+      {
+        "name": "phone",
+        "value": "30rem"
+      },
+      {
+        "name": "list-stack",
+        "value": "44rem"
+      },
+      {
+        "name": "margin-contents",
+        "value": "80rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Section Opener",
+      "kind": "custom",
+      "refersTo": "code-panel",
+      "description": "h2 with the chapter number in a filled accent circle.",
+      "html": "<h2 class=\"ds-open\"><span>5</span> Using Third-Party Images</h2>",
+      "css": ".ds-open{display:grid;grid-template-columns:auto 1fr;column-gap:.8rem;margin:0;font-family:Literata,Georgia,serif;font-size:1.8rem;line-height:1.2;font-weight:620;letter-spacing:-.01em;color:var(--head)}.ds-open span{display:grid;place-items:center;min-width:2.3rem;height:2.3rem;border-radius:999px;background:var(--accent);color:var(--on-accent);font-family:Figtree,system-ui,sans-serif;font-size:1.05rem;font-weight:700}"
+    },
+    {
+      "name": "Code Panel",
+      "kind": "custom",
+      "refersTo": "code-panel",
+      "description": "Borderless tinted panel with a quiet header.",
+      "html": "<div class=\"ds-code\"><div><span>bash</span><button type=\"button\">Copy</button></div><pre>docker run --rm -it ubuntu bash</pre></div>",
+      "css": ".ds-code{border-radius:12px;background:var(--code-bg);overflow:hidden}.ds-code div{display:flex;justify-content:space-between;align-items:center;min-height:2.5rem;padding:.2rem .4rem 0 1.15rem;font-family:Figtree,sans-serif;font-size:.8rem;font-weight:550;color:var(--ink-soft)}.ds-code button{background:none;border:0;border-radius:8px;min-height:2rem;padding:0 .7rem;font:inherit;color:inherit;cursor:pointer}.ds-code button:hover{background:var(--surface-2);color:var(--ink)}.ds-code button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.ds-code pre{margin:0;padding:.5rem 1.15rem 1.15rem;font-family:'Commit Mono',monospace;font-size:.855rem;line-height:1.68;color:var(--ink);overflow-x:auto}"
+    },
+    {
+      "name": "Contents Button",
+      "kind": "button",
+      "refersTo": "contents-button",
+      "description": "Floating pill that opens the contents list below 80rem.",
+      "html": "<button class=\"ds-toc\" type=\"button\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\"><path d=\"M5 7h14M5 12h14M5 17h9\"/></svg>Contents</button>",
+      "css": ".ds-toc{display:inline-flex;align-items:center;gap:.5rem;min-height:2.75rem;padding:0 1rem 0 .85rem;border:0;border-radius:999px;background:var(--surface-2);color:var(--ink);font-family:Figtree,sans-serif;font-size:.95rem;font-weight:550;cursor:pointer;box-shadow:0 6px 18px -8px oklch(20% 0.03 60 / .45)}.ds-toc:hover{background:var(--wash)}.ds-toc:focus-visible{outline:2px solid var(--accent);outline-offset:3px}"
+    },
+    {
+      "name": "Keep Reading Card",
+      "kind": "card",
+      "refersTo": "more-card",
+      "description": "Next or previous post at the end of a post.",
+      "html": "<a class=\"ds-more\" href=\"#\"><span>Next post</span><b>A Quick Playbook for Cybersecurity Professionals</b><span>6 min read</span></a>",
+      "css": ".ds-more{display:flex;flex-direction:column;gap:.35rem;max-width:20rem;padding:1.1rem 1.3rem 1.2rem;border-radius:16px;background:var(--surface);text-decoration:none;transition:background-color .15s}.ds-more span{font-family:Figtree,sans-serif;font-size:.86rem;color:var(--ink-soft)}.ds-more b{font-family:Literata,Georgia,serif;font-size:1.18rem;line-height:1.3;font-weight:620;color:var(--head)}.ds-more:hover{background:var(--surface-2)}.ds-more:hover b{color:var(--accent-strong)}.ds-more:focus-visible{outline:2px solid var(--accent);outline-offset:3px}"
+    },
+    {
+      "name": "Menu",
+      "kind": "nav",
+      "refersTo": "draft-badge",
+      "description": "Masthead links; the current page is underlined in the accent.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Posts</a><a href=\"#\">About</a></nav>",
+      "css": ".ds-nav{display:inline-flex;gap:.75rem;font-family:Figtree,sans-serif;font-weight:500}.ds-nav a{display:flex;align-items:center;min-height:2.75rem;padding:0 .6rem;border-radius:8px;color:var(--ink-soft);text-decoration:none}.ds-nav a:hover{color:var(--ink);background:var(--surface)}.ds-nav a[aria-current]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:.45em}.ds-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}"
+    },
+    {
+      "name": "Draft Badge",
+      "kind": "chip",
+      "refersTo": "draft-badge",
+      "description": "Marks unpublished posts.",
+      "html": "<span class=\"ds-draft\">Draft</span>",
+      "css": ".ds-draft{padding:.18em .65em;border-radius:999px;background:var(--wash);color:var(--head);font-family:Figtree,sans-serif;font-size:.75rem;font-weight:650;letter-spacing:.05em;text-transform:uppercase}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Reading Chair",
+    "overview": "A page you settle into. The first screen of a post is its title, one line of meta, the cover and the opening words, and nothing needs decoding. Navigation exists and waits until it is wanted.\n\nColor and depth live around the reading, never behind it. A tinted header field holds the site name and the title, and the cover image rests across its lower edge with a soft shadow. Cards, code panels and tables sit slightly above a calm tinted ground, and the page ends on a deep colored footer. Each palette has a main hue and one supporting hue: **warm** is paper, terracotta and moss green; **cool** is pale sage, dusk blue and amber. Each has a light and a dark mode, and the site owner picks one with `params.palette` in `hugo.yaml`.",
+    "keyCharacteristics": [
+      "Reading first: Literata at 19px with 1.7 line height in a 41rem column, on a calm ground with nothing tinted behind paragraphs",
+      "A tinted header field with the cover overlapping its lower edge",
+      "One main hue and one supporting hue per palette",
+      "Soft shadows and light cards for depth; body text above 12:1, every other text pair above 5.5:1",
+      "Filled chapter number badges and a two-part opener rule on sections",
+      "Contents as a margin list with a filled current item on wide screens, and a button otherwise",
+      "A deep colored footer closing the page"
+    ],
+    "rules": [
+      {
+        "name": "The Color Around, Calm Within Rule",
+        "body": "Color fills the header field, panels, badges, cards and the footer. Paragraphs always sit on the plain ground, and inline code stays neutral.",
+        "section": "Colors"
+      },
+      {
+        "name": "The Two Hue Rule",
+        "body": "Each palette has a main hue (links, headings, badges, washes) and one supporting hue (bullets, the code language label, the second dot of the mark and the opener rule). The supporting hue never fills an area inside running text.",
+        "section": "Colors"
+      },
+      {
+        "name": "The Mood Not Alarm Rule",
+        "body": "No hue on the page may read as error, warning or success. Reds and pinks are out for the supporting hue.",
+        "section": "Colors"
+      },
+      {
+        "name": "The Twin Palette Rule",
+        "body": "Any new color role must be defined for every palette in both modes, or not added.",
+        "section": "Colors"
+      },
+      {
+        "name": "The Serif Reads, Sans Assists Rule",
+        "body": "Anything the reader reads as content is Literata. Figtree is for chrome and tabular data. Monospace is for code only.",
+        "section": "Typography"
+      },
+      {
+        "name": "The Soft Lift Rule",
+        "body": "Depth is a light card plus a wide, soft, downward shadow in a dark tone of the palette. No hard offsets, no glows, and no shadow on anything inside the text column except images.",
+        "section": "Elevation & Depth"
+      }
+    ],
+    "dos": [
+      "Do keep the first screen of a post to title, meta, cover and the opening paragraph.",
+      "Do define every color for every palette and both modes, and re-measure contrast after any token change.",
+      "Do keep body text at Literata 400, 1.1875rem, 1.7, in the 41rem column on the plain ground.",
+      "Do keep inline code neutral and the supporting hue out of running text.",
+      "Do keep Hugo's default heading IDs; posts link to them."
+    ],
+    "donts": [
+      "Don't tint the ground behind paragraphs or add a sticky colored band.",
+      "Don't use red, pink or any hue that reads as an error or success state.",
+      "Don't use pure white, pure black or neutral grey.",
+      "Don't add a colored side stripe to cards or callouts; tint the whole block.",
+      "Don't set prose in the sans or the monospace face.",
+      "Don't load fonts or scripts from another host at runtime."
+    ]
+  }
+}

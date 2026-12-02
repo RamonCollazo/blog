@@ -59,11 +59,6 @@ main() {
     git fetch --unshallow
   fi
 
-  # Clone themes repository
-  echo "Cloning themes..."
-  git submodule update --init --recursive
-  git config core.quotepath false
-
   # Build the site
   echo "Building the site..."
   hugo --gc --minify

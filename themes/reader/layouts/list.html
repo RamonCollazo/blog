@@ -1,0 +1,17 @@
+{{ define "bodyclass" }}is-list{{ end }}
+{{ define "main" }}
+{{ $pages := cond (eq .Kind "section") .RegularPages .Pages }}
+<header class="hero">
+  <div class="wrap page-head">
+    <h1>{{ .Title }}</h1>
+  </div>
+</header>
+<div class="wrap list-body">
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  {{ if $pages }}
+  {{ partial "entries.html" $pages }}
+  {{ else }}
+  <p>Nothing is listed here yet. <a href="{{ "posts/" | relURL }}">See all posts</a>.</p>
+  {{ end }}
+</div>
+{{ end }}

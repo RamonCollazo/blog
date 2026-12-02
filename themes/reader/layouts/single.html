@@ -1,0 +1,57 @@
+{{ define "bodyclass" }}is-single{{ end }}
+{{ define "main" }}
+{{ $isPost := eq .Section "posts" }}
+{{ $sections := partial "sections.html" . }}
+{{ $hasToc := ge (len $sections) 3 }}
+<article class="post{{ if $hasToc }} has-toc{{ end }}">
+  <header class="hero">
+  <div class="page-head col">
+    <h1>{{ .Title }}</h1>
+    {{ if $isPost }}
+    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time><span>{{ .ReadingTime }} min read</span>{{ if $hasToc }}<a class="meta-toc" href="#contents">Contents</a>{{ end }}{{ if .Draft }}<span class="draft">Draft</span>{{ end }}</p>
+    {{ end }}
+  </div>
+  </header>
+  {{ with partial "cover-resource.html" . }}
+  {{ $img := .Resize (printf "%dx webp q82" (cond (gt .Width 1600) 1600 .Width)) }}
+  {{ $small := .Resize "800x webp q80" }}
+  <figure class="cover">
+    <img src="{{ $img.RelPermalink }}" srcset="{{ $small.RelPermalink }} 800w, {{ $img.RelPermalink }} {{ $img.Width }}w" sizes="(min-width: 52rem) 50rem, 100vw" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Params.cover.alt | default "" }}" fetchpriority="high" decoding="async">
+    {{ with $.Params.cover.caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+  </figure>
+  {{ end }}
+  {{ if $hasToc }}
+  <details class="toc-pop" id="contents">
+    <summary><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h9"/></svg><span>Contents</span></summary>
+    <nav class="toc" aria-label="Contents">
+      {{ partial "toc-list.html" $sections }}
+    </nav>
+  </details>
+  {{ end }}
+  <div class="post-body">
+    {{ if $hasToc }}
+    <aside class="toc-side">
+      <nav class="toc" aria-label="Contents">
+        <p class="toc-label">Contents</p>
+        {{ partial "toc-list.html" $sections }}
+      </nav>
+    </aside>
+    {{ end }}
+    <div class="prose col">
+      {{ .Content }}
+    </div>
+  </div>
+  {{ if $isPost }}
+  {{ if or .PrevInSection .NextInSection }}
+  <nav class="more col" aria-labelledby="more-h">
+    <h2 id="more-h">Keep reading</h2>
+    <div class="more-grid">
+      {{ with .NextInSection }}<a class="more-card" href="{{ .RelPermalink }}"><span class="more-label">Next post</span><span class="more-title">{{ .Title }}</span><span class="more-meta">{{ .ReadingTime }} min read</span></a>{{ end }}
+      {{ with .PrevInSection }}<a class="more-card" href="{{ .RelPermalink }}"><span class="more-label">Previous post</span><span class="more-title">{{ .Title }}</span><span class="more-meta">{{ .ReadingTime }} min read</span></a>{{ end }}
+    </div>
+    <p class="more-all"><a href="{{ "posts/" | relURL }}">All posts</a></p>
+  </nav>
+  {{ end }}
+  {{ end }}
+</article>
+{{ end }}

@@ -1,0 +1,11 @@
+{{- $u := urls.Parse .Destination -}}
+{{- $r := false -}}
+{{- if not $u.IsAbs -}}{{- with .PageInner.Resources.Get (strings.TrimPrefix "./" $u.Path) -}}{{- $r = . -}}{{- end -}}{{- end -}}
+{{- if and $r (ne $r.MediaType.SubType "svg") -}}
+{{- $w := cond (gt $r.Width 1600) 1600 $r.Width -}}
+{{- $img := $r.Resize (printf "%dx webp q82" $w) -}}
+{{- $small := $r.Resize (printf "%dx webp q80" (cond (gt $r.Width 800) 800 $r.Width)) -}}
+<img src="{{ $img.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ $small.Width }}w, {{ $img.RelPermalink }} {{ $img.Width }}w" sizes="(min-width: 44rem) 41rem, 100vw" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
+{{- else -}}
+<img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
+{{- end -}}

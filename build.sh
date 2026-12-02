@@ -7,7 +7,7 @@
 
 main() {
 
-  HUGO_VERSION=0.153.2
+  HUGO_VERSION=0.171.0
 
   export TZ=America/Puerto_Rico
 

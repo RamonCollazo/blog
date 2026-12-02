@@ -1,5 +1,5 @@
 [tools]
-hugo = "0.153.2"
+hugo = "0.171.0"
 
 [tasks.serve]
 description = "Hugo dev server with drafts (http://localhost:1313)"

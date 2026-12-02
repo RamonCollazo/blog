@@ -6,7 +6,7 @@ in your own user-level agent config, not here.
 ## What this repo is
 
 The source of raymondcollazo.com: a Hugo site of long-form technical posts. Production is built by
-Cloudflare from `master` using `build.sh`.
+Cloudflare from `main` using `build.sh`.
 
 ## Layout
 
@@ -20,7 +20,7 @@ Cloudflare from `master` using `build.sh`.
 
 ## Rules
 
-- **Pushing publishes.** A push to `master` reaches the public mirror and triggers the production
+- **Pushing publishes.** A push to `main` reaches the public mirror and triggers the production
   build. Push only when the site owner says so. Experiments live on their own branches (for example
   `theme/*`) and are not pushed unless asked.
 - **The repo is public.** No personal data, student IDs, grades or private notes in posts, commits or

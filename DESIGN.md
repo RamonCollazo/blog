@@ -210,7 +210,7 @@ Two palettes with the same roles. The tokens below name the warm palette; every 
 - **Ground** (`*-ground`): the page. Tinted, never white.
 - **Field** (`*-field` to `*-field-low`): the header field, a soft vertical gradient within one hue family.
 - **Card** (`*-card`): post cards, tables, the open contents list, the current menu item. Lighter than the ground in light mode, slightly raised in dark mode.
-- **Surface** and **Surface Strong**: inline code and hovered contents items; hovered table rows, the draft badge, and the Contents button in dark mode.
+- **Surface** and **Surface Strong**: inline code and hovered contents items; the draft badge, and the Contents button in dark mode.
 - **Wash** (`*-wash`): table heads, the current Contents item, hovered link fill, the "Keep reading" cards, text selection.
 - **Code Ground** and **Code Head**: the code panel and its header strip.
 - **Deep** (`*-deep`) with **On Deep**: the footer band.
@@ -260,7 +260,7 @@ Two further values of `params.palette`, built from an earthy, natural-fibre fami
 Text inside the header field reads its colors from the `--on-field-*` tokens (`--on-field`, `--on-field-ink`, `--on-field-soft`, `--on-field-accent`, `--on-field-strong`, `--on-field-accent-2`, `--field-chip`, `--field-wash`). Warm and cool leave them pointing at the ordinary text tokens; a palette with a dark header in light mode sets them.
 
 ### Contrast
-Measured in the browser on 2026-12-02 for every text and background pair in all four palette and mode combinations. Lowest text pair: 5.50:1 (a link inside a hovered table row, cool light). Body text is 12.8:1 or better. Non-text marks are 5.7:1 or better.
+Measured in the browser on 2026-12-02 for every text and background pair in all four palette and mode combinations. Lowest text pair: 5.86:1 (code comments, cool dark). Body text is 12.8:1 or better. Non-text marks are 5.7:1 or better.
 
 ### Named Rules
 **The Color Around, Calm Within Rule.** Color fills the header field, panels, badges, cards and the footer. Paragraphs always sit on the plain ground, and inline code stays neutral.

@@ -4,7 +4,6 @@ title: Raymond Collazo
 theme: ["reader"]
 
 params:
-  palette: slate
   description: Notes on DevOps, Cloud, Security and Data, written as I learn.
   intro: This blog is my personal learning space, a place where I document what I'm studying, building, breaking, and improving along the way. [More about me](/about/).
 

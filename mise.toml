@@ -1,0 +1,10 @@
+[tools]
+hugo = "0.153.2"
+
+[tasks.serve]
+description = "Hugo dev server with drafts (http://localhost:1313)"
+run = "hugo server -D"
+
+[tasks.build]
+description = "Production build into ./public"
+run = "hugo --gc --minify"

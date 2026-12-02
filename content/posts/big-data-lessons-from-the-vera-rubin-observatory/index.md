@@ -1,7 +1,7 @@
 ---
 date: '2026-12-01T12:00:00-04:00'
 draft: true
-title: 'A Telescope That Ships a Database: Big Data Lessons from the Vera C. Rubin Observatory'
+title: 'Big Data Lessons from the Vera C. Rubin Observatory'
 summary: 'What I learned writing a research article on the Vera C. Rubin Observatory for my graduate big data course, from its batch and streaming pipelines to the database and Kubernetes platform behind it.'
 cover:
     image: "camera.jpg"
